@@ -1,0 +1,107 @@
+body {
+    background: linear-gradient(135deg, #3ca1e4, #54ce49)
+}
+
+.Authbox {
+    align-content: center;
+    height: 540px;
+    padding-left: 90px;
+    width: 400px;
+    margin: 2rem 0rem 0px 29rem;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    font-size: 15px;
+}
+
+.emaillogo {
+    margin-top: -1.3rem;
+    position: absolute;
+}
+
+
+.inputpass {
+    position: absolute;
+    margin-top: -0.7rem;
+}
+
+input {
+    font-size: 15px;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    background-color: rgba(183, 181, 181, 0.685);
+    border: none;
+    color: black;
+    position: absolute;
+}
+
+input:hover {
+    background-color: rgb(235, 234, 234);
+}
+
+.page {
+    margin-top: 4rem;
+    margin-left: 37rem;
+    position: absolute;
+    font-size: 30px;
+}
+
+.loginbutton {
+    margin-top: 2rem;
+    margin-left: 4.5rem;
+}
+
+.signbutton {
+    width: 16rem;
+    height: 2.5rem;
+    margin-top: 3rem;
+    margin-left: 1.5rem;
+}
+
+.Homepage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    border-radius: 60px;
+    width: 10rem;
+    height: 2rem;
+    margin-top: 4rem;
+}
+
+
+button:hover{
+    background-color: #54ce49;
+    color: rgb(212, 255, 0);
+}
+
+.App {
+    text-align: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.upload-section {
+    margin-bottom: 20px;
+}
+
+.distributed-lists {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.agent-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: left;
+}
+
+.agent-card h2 {
+    margin-top: 0;
+}
